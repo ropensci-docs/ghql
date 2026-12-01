@@ -1,0 +1,13 @@
+{
+  "commit": {
+    "commit": "d73c189988eb01195d205fd20329cb6334047288",
+    "author": "Christopher P. B. Smolen <chrispbsmolen@gmail.com>",
+    "time": "2026-11-27T17:58:18Z",
+    "files": 2,
+    "merge": true,
+    "message": "Merge pull request #46 from ropensci/fix-typos\n\nFix typos in comments"
+  },
+  "repo": "https://github.com/ropensci/ghql",
+  "pkg": "ghql",
+  "time": "2026-12-01T22:29:29Z"
+}
